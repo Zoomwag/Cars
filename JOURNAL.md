@@ -45,6 +45,35 @@ After spending probably 2 hours fixing the errors and colouring i think that it 
 <img width="897" height="580" alt="image" src="https://github.com/user-attachments/assets/eb23d95a-38f5-4ad7-947f-68e86291a656" />
 
 
-**Author:** [Name]
+# Devlog 7
+
+**Author:** William
+
+Here I started by learning the basics of form design, also I started the side of the car by adding a cube of sketches as canvases in the shape of the car.
+
+<img width="645" height="595" alt="Screenshot 2026-10-11 220649" src="https://github.com/user-attachments/assets/9d6b7706-8dc3-47a3-bfa8-081a2582c3bf" />
+
+# Devlog 8
+
+**Author:** William
+
+This is where I got to the peak of my form skills before the files corrupted too many times, I got quite far but it really annoyed me because I thought it was looking quite good.
+
+<img width="1036" height="522" alt="Screenshot 2026-10-15 194533" src="https://github.com/user-attachments/assets/fbe4bcc9-9e48-49f1-ab0f-522ee942e568" />
+
+# Devlog 9
+
+**Author:** William
+
+Due to the old file corrupting I began to remake the car quickly by making a cool frame with 3d sketches then just doing a bunch of tube sweeps. I also added trusses for the suspension when connecting to the wheels.
+
+<img width="1917" height="978" alt="image" src="https://github.com/user-attachments/assets/b6a2a462-23af-4c85-8c69-0701a835f902" />
 
 
+# Devlog 10
+
+**Author:** William
+
+To finish I added the things that I would need such as the motor mount and holder along with the reciever, ESC and battery holder, then I added some gears for a nice ratio then finally some super large tires.
+
+<img width="1916" height="1008" alt="image" src="https://github.com/user-attachments/assets/9ee81511-2f9a-40aa-89ae-2ee1ee2dd102" />
