@@ -25,7 +25,7 @@ This is a sports car chssis that is losely desinged based aorund the keosing jes
 
 
 ### OVERVIEW
-Overall this project went well, apart from the fact that the **Chassis 01 – Off-Road ** got corrupted every time I saved. This went on until i had to restart many times and to do so again would be a waste. This can be seen in our lapses. Despite that we managed to finish the project with 1 chassis and the prototype design. Along with that the prototype design can be made by cutting the cage in half in the slicer:
+Overall this project went well, apart from the fact that the *Chassis 01 – Off-Road* got corrupted every time I saved. This went on until i had to restart many times and to do so again would be a waste. This can be seen in our lapses. Despite that we managed to finish the project with 1 chassis and the prototype design. Along with that the prototype design can be made by cutting the cage in half in the slicer:
 
 <img width="3837" height="2035" alt="image" src="https://github.com/user-attachments/assets/6dfc19c2-8a14-46b7-ba11-e2494f27569d" />
 
