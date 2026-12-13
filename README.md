@@ -29,8 +29,6 @@ Overall this project went well, apart from the fact that the *Chassis 01 – Off
 
 <img width="3837" height="2035" alt="image" src="https://github.com/user-attachments/assets/6dfc19c2-8a14-46b7-ba11-e2494f27569d" />
 
+Furthermore this is the wiring diagram used in an RC car like this:
 
-
-
-
-
+<img width="348" height="350" alt="image" src="https://github.com/user-attachments/assets/db2247c3-f056-444c-b987-beb0725c2e99" />
